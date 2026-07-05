@@ -69,7 +69,7 @@ export default function ContactPage() {
                             <a
                               href={href}
                               className="mt-0.5 block font-semibold text-white transition-colors hover:text-brand-300"
-                              dir={title === info.address ? undefined : "ltr"}
+                              dir="ltr"
                               target={href.startsWith("https") ? "_blank" : undefined}
                               rel={href.startsWith("https") ? "noopener noreferrer" : undefined}
                             >
